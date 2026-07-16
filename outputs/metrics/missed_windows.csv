@@ -1,0 +1,6 @@
+service_zone,jobs,missed_jobs,missed_pct,avg_minutes_late_when_late
+West,105,9,8.6,26.2
+North,179,11,6.1,17.8
+South,151,7,4.6,27.9
+East,114,5,4.4,29.5
+Central,227,8,3.5,28.1

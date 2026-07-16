@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+# Optional: only needed if GOOGLE_MAPS_API_KEY is set to use the real
+# Distance Matrix API instead of the offline haversine estimator.
+requests>=2.28

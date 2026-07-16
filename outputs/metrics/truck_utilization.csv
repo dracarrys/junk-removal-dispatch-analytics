@@ -1,0 +1,7 @@
+truck_id,driver,capacity_cy,active_days,avg_jobs_per_day,avg_busy_minutes,utilization_rate,flag
+T06,F. Haddad,12,25,2.28,167.2,0.348,UNDER-UTILIZED
+T05,E. Johansson,12,26,2.92,210.5,0.438,UNDER-UTILIZED
+T03,C. Nguyen,15,26,5.38,388.9,0.81,ok
+T04,D. Alvarez,15,26,5.85,422.8,0.881,ok
+T02,B. Okafor,20,26,6.69,477.3,0.994,ok
+T01,A. Rivera,20,26,6.81,480.2,1.0,ok

@@ -1,0 +1,6 @@
+service_zone,jobs,avg_completion_min,avg_load_cy,avg_price_usd,total_revenue_usd
+East,114,49.2,9.5,368.0,41952.56
+South,151,47.4,9.0,353.13,53322.15
+North,179,46.3,8.7,337.83,60470.7
+West,105,45.9,8.5,341.12,35817.69
+Central,227,44.6,8.1,323.67,73473.79

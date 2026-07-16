@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Local env / secrets
+.env
+
+# The SQLite model is a build artifact (rebuilt by the pipeline)
+outputs/dispatch.db
+
+# OS
+.DS_Store
+Thumbs.db
